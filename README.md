@@ -1,7 +1,13 @@
 # Django Socio Grpc
 
+> [!IMPORTANT]
+> **This project is in maintenance-only mode.**
+> Socotec is moving its own services away from gRPC, so no new features are planned.
+> We may still release critical or security fixes, but we can't guarantee a response to issues and pull requests.
+> This repository will eventually be archived. Published versions will stay available on PyPI, and the license allows you to fork the project.
+
 ![https://img.shields.io/pypi/v/django-socio-grpc.svg](https://img.shields.io/pypi/v/django-socio-grpc.svg)
-![https://img.shields.io/badge/Maintained%3F-yes-green.svg](https://img.shields.io/badge/Maintained%3F-yes-green.svg)
+![Maintenance only](https://img.shields.io/badge/Maintained%3F-maintenance%20only-orange.svg)
 ![https://img.shields.io/pypi/pyversions/django-socio-grpc](https://img.shields.io/pypi/pyversions/django-socio-grpc)
 ![https://img.shields.io/pypi/l/django-socio-grpc](https://img.shields.io/pypi/l/django-socio-grpc)
 ![Read the Docs](https://img.shields.io/readthedocs/django-socio-grpc)
